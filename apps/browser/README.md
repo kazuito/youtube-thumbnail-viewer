@@ -30,7 +30,7 @@ Chrome and desktop Firefox extension that injects the current video's thumbnail 
    Uses WXT's `createIntegratedUi` to mount a `<ytv-thumbnail-preview>` element as the first child of `#description-inline-expander`. Cancels stale requests on navigation and removes both the UI and its observer when leaving watch pages.
 
 4. `assets/styles.css`
-   Floats the preview to the right, enforces a 16:9 frame, handles fade-in and fade-out transitions, and applies a couple of YouTube-specific overrides so the injected thumbnail behaves like part of the page.
+   Floats the preview to the right, keeps a fixed height while following the image's own aspect ratio, handles fade-in and fade-out transitions, and applies a couple of YouTube-specific overrides so the injected thumbnail behaves like part of the page.
 
 ## Project Structure
 

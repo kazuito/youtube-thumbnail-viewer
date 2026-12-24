@@ -11,8 +11,7 @@ ytv-thumbnail-preview {
     display: flex;
     border-radius: 8px;
     transition: 0.2s;
-    aspect-ratio: 16 / 9;
-    height: calc(12rem - 4px);
+    width: fit-content;
 
     &:hover {
       filter: brightness(1.1);
@@ -22,8 +21,8 @@ ytv-thumbnail-preview {
     }
 
     & .ytv-image {
-      width: 100%;
-      height: 100%;
+      width: auto;
+      height: calc(12rem - 4px);
       border-radius: 8px;
       transition: 0.48s ease-out;
 
